@@ -1,0 +1,111 @@
+{
+  "logo": "/img/site/logo.jpg",
+  "achtergrond": "/img/site/hugo1.jpg",
+  "overfoto": "/img/site/p1020131.jpg",
+  "email": "Hugo.Van.den.Heuvel@telenet.be",
+  "telefoon": "+32 13 29 64 01",
+  "nl": {
+    "slogans": [
+      "een verwonderend gevoel geven",
+      "verbeelding creëren",
+      "emotie opwekken"
+    ],
+    "over_titel": "Van “hoe werkt dat?” naar beeldhouwen",
+    "over_citaat": "Kunst is voor mij een werk maken dat mensen een verwonderend gevoel geeft, verbeelding creëert en vooral emotie opwekt, een “WOW” als gevolg.",
+    "over_tekst": "Geboren in Wilrijk (Antwerpen) in 1954. Als kind gefascineerd door de achtergrond van “Hoe werkt dat?”. Dat leidde tot een technische studie, en de interesse voor architectuur, interieur, kleur en verlichting was er altijd. Op jonge leeftijd begonnen met tekenen en schilderen, zonder kunstonderwijs te volgen.\n\nEind 2014 gestart met een opleiding beeldhouwen aan de academie in Rillaar, onder leiding van Maarten Ceulemans.\n\nNieuwsgierigheid van mensen opwekken naar inhoud, achtergrond en techniek, en zo iets fascinerends creëren. Met bewondering voor kunstenaars zoals Panamarenko, Escher, Theo Jansen en vele anderen, die boeiend en verfrissend werk maken.",
+    "over_onderschrift": "Orde en chaos, uit “People of Art” (2019)",
+    "materialen": [
+      "klei",
+      "gips",
+      "hout",
+      "acrylhars",
+      "kneedepoxy",
+      "was",
+      "brons",
+      "PUR"
+    ],
+    "materialen_tekst": "Een boeiende confrontatie met verschillende technieken, waarbij persoonlijke interpretatie van groot belang is.",
+    "getuigenissen": [
+      {
+        "tekst": "Ik sta perplex! Wat maak jij prachtige dingen. Ik ben helemaal verliefd op een aantal. Ik wens je ontzettend veel succes!",
+        "naam": "C.P."
+      },
+      {
+        "tekst": "Gij hebt uw roeping gevonden nu.",
+        "naam": "C.V.H."
+      },
+      {
+        "tekst": "Die van de kaarten is mijn favoriet. Het is te zien dat je er tijd in gestoken hebt, maar dat je talent hebt staat buiten kijf. Misschien toch eens exposeren?",
+        "naam": "N.B."
+      },
+      {
+        "tekst": "Knap gedaan. Nooit gedacht dat jij daar het geduld voor zou hebben.",
+        "naam": "S.E."
+      },
+      {
+        "tekst": "Wanneer ga jij een kunstgalerij starten en er je werk exposeren?",
+        "naam": "B.VR."
+      },
+      {
+        "tekst": "Hier moet je verder mee tentoonstellen.",
+        "naam": "M.C."
+      },
+      {
+        "tekst": "Ik vind het echt knap wat je aan het doen bent.",
+        "naam": "K.L."
+      }
+    ]
+  },
+  "en": {
+    "slogans": [
+      "giving a feeling of wonder",
+      "creating imagination",
+      "arousing emotion"
+    ],
+    "over_titel": "From “how does it work?” to sculpture",
+    "over_citaat": "Art, for me, is making a work that gives people a feeling of wonder, creates imagination and above all arouses emotion, with a “WOW” as a result.",
+    "over_tekst": "Born in Wilrijk (Antwerp) in 1954. As a child fascinated by “how does it work?”, which led to technical studies; an interest in architecture, interior design, colour and lighting was always there. Started drawing and painting at a young age, without formal art education.\n\nAt the end of 2014 he began sculpture training at the academy in Rillaar, led by Maarten Ceulemans.\n\nArousing people's curiosity about content, background and technique, and so creating something fascinating. With admiration for artists such as Panamarenko, Escher, Theo Jansen and many others who create fascinating and refreshing work.",
+    "over_onderschrift": "Order and chaos, from “People of Art” (2019)",
+    "materialen": [
+      "clay",
+      "plaster",
+      "wood",
+      "acrylic resin",
+      "epoxy putty",
+      "wax",
+      "bronze",
+      "PU foam"
+    ],
+    "materialen_tekst": "A fascinating confrontation with different techniques, in which personal interpretation is very important.",
+    "getuigenissen": [
+      {
+        "tekst": "I am perplexed! What beautiful things you make. I'm completely in love with a few of them. I wish you lots of success!",
+        "naam": "C.P."
+      },
+      {
+        "tekst": "You have found your vocation now.",
+        "naam": "C.V.H."
+      },
+      {
+        "tekst": "The one with the cards is my favourite. You can see you put time into it, but that you have talent is beyond dispute. Maybe exhibit?",
+        "naam": "N.B."
+      },
+      {
+        "tekst": "Well done. Never thought you would have the patience for it.",
+        "naam": "S.E."
+      },
+      {
+        "tekst": "When are you going to start an art gallery and exhibit your work?",
+        "naam": "B.VR."
+      },
+      {
+        "tekst": "You must continue exhibiting with this.",
+        "naam": "M.C."
+      },
+      {
+        "tekst": "I think it's really impressive what you're doing.",
+        "naam": "K.L."
+      }
+    ]
+  }
+}

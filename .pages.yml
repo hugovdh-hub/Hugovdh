@@ -1,0 +1,93 @@
+# Beheer van hugovdh.be via Pages CMS (https://app.pagescms.org)
+media:
+  input: img
+  output: /img
+  categories: [image]
+  rename: safe
+
+content:
+  - name: albums
+    label: Werken (albums)
+    icon: Image01
+    type: file
+    path: data/albums.json
+    list: true
+    fields:
+      - name: titel
+        label: Titel van het album
+        type: string
+        required: true
+      - name: jaar
+        label: Jaar
+        type: string
+        required: true
+        description: Bijvoorbeeld 2027. Albums met hetzelfde jaar komen samen onder dat jaar.
+      - name: omslag
+        label: Omslagfoto
+        type: image
+        required: true
+        description: De foto die op de overzichtspagina getoond wordt.
+      - name: tekst
+        label: Uitleg bij het album (mag leeg blijven)
+        type: text
+      - name: fotos
+        label: Foto's
+        type: object
+        list: true
+        fields:
+          - name: foto
+            label: Foto
+            type: image
+            required: true
+          - name: titel
+            label: Titel van het werk
+            type: string
+
+  - name: site
+    label: Teksten van de website
+    icon: Edit02
+    type: file
+    path: data/site.json
+    operations: { delete: false }
+    fields:
+      - { name: logo, label: Logo, type: image }
+      - { name: achtergrond, label: Grote foto bovenaan, type: image }
+      - { name: overfoto, label: Foto bij "Over Hugo", type: image }
+      - { name: email, label: E-mailadres, type: string }
+      - { name: telefoon, label: Telefoon, type: string }
+      - name: nl
+        label: Nederlands
+        type: object
+        fields:
+          - { name: slogans, label: "Zinnen na 'Kunst is…'", type: string, list: true }
+          - { name: over_titel, label: Titel bij Over Hugo, type: string }
+          - { name: over_citaat, label: Citaat, type: text }
+          - { name: over_tekst, label: Tekst Over Hugo, type: text }
+          - { name: over_onderschrift, label: Onderschrift bij de foto, type: string }
+          - { name: materialen, label: Materialen, type: string, list: true }
+          - { name: materialen_tekst, label: Tekst bij materialen, type: text }
+          - name: getuigenissen
+            label: Getuigenissen
+            type: object
+            list: true
+            fields:
+              - { name: tekst, label: Tekst, type: text }
+              - { name: naam, label: Initialen, type: string }
+      - name: en
+        label: English
+        type: object
+        fields:
+          - { name: slogans, label: "Lines after 'Art is…'", type: string, list: true }
+          - { name: over_titel, label: Title About Hugo, type: string }
+          - { name: over_citaat, label: Quote, type: text }
+          - { name: over_tekst, label: Text About Hugo, type: text }
+          - { name: over_onderschrift, label: Photo caption, type: string }
+          - { name: materialen, label: Materials, type: string, list: true }
+          - { name: materialen_tekst, label: Text materials, type: text }
+          - name: getuigenissen
+            label: Testimonials
+            type: object
+            list: true
+            fields:
+              - { name: tekst, label: Text, type: text }
+              - { name: naam, label: Initials, type: string }
