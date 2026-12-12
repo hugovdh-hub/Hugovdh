@@ -9,9 +9,17 @@ content:
   - name: albums
     label: Werken (albums)
     icon: Image01
-    type: file
-    path: data/albums.json
-    list: true
+    type: collection
+    path: data/albums
+    format: json
+    filename: '{jaar}-{titel}.json'
+    create: { label: Nieuw album }
+    view:
+      fields: [titel, jaar]
+      primary: titel
+      sort: [jaar, volgorde, titel]
+      search: [titel, jaar]
+      default: { sort: jaar, order: asc }
     fields:
       - name: titel
         label: Titel van het album
@@ -22,6 +30,10 @@ content:
         type: string
         required: true
         description: Bijvoorbeeld 2027. Albums met hetzelfde jaar komen samen onder dat jaar.
+      - name: volgorde
+        label: Volgorde binnen het jaar (mag leeg blijven)
+        type: number
+        description: Lager getal komt eerst. Leeg laten zet het album achteraan in dat jaar.
       - name: omslag
         label: Omslagfoto
         type: image

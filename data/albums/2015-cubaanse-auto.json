@@ -1,0 +1,41 @@
+{
+  "titel": "Cubaanse auto",
+  "jaar": "2015",
+  "volgorde": 50,
+  "omslag": "/img/omslag/dscn2188-kopie.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/15.jpg",
+      "titel": "Cubaanse auto"
+    },
+    {
+      "foto": "/img/werken/dscn2185-kopie.jpg",
+      "titel": "Cubaanse auto"
+    },
+    {
+      "foto": "/img/werken/dscn2188-kopie.jpg",
+      "titel": "Cubaanse auto"
+    },
+    {
+      "foto": "/img/werken/wp-20160224-003.jpg",
+      "titel": "Cubaanse auto"
+    },
+    {
+      "foto": "/img/werken/wp-20160309-003.jpg",
+      "titel": "Cubaanse auto"
+    },
+    {
+      "foto": "/img/werken/wp-20160315-003.jpg",
+      "titel": "Cubaanse auto"
+    },
+    {
+      "foto": "/img/werken/wp-20160419-002.jpg",
+      "titel": "In opbouw"
+    },
+    {
+      "foto": "/img/werken/wp-20160420-001.jpg",
+      "titel": "Cubaanse auto"
+    }
+  ]
+}

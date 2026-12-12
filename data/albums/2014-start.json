@@ -1,0 +1,41 @@
+{
+  "titel": "Start",
+  "jaar": "2014",
+  "volgorde": 20,
+  "omslag": "/img/omslag/5.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/1-0.jpg",
+      "titel": "Mijn huis"
+    },
+    {
+      "foto": "/img/werken/2-0.jpg",
+      "titel": "Stoel"
+    },
+    {
+      "foto": "/img/werken/3.jpg",
+      "titel": "Bikkel"
+    },
+    {
+      "foto": "/img/werken/5.jpg",
+      "titel": "Kubus in kubus"
+    },
+    {
+      "foto": "/img/werken/8-0.jpg",
+      "titel": "Hand"
+    },
+    {
+      "foto": "/img/werken/doek.jpg",
+      "titel": "Doek"
+    },
+    {
+      "foto": "/img/werken/p1010822.jpg",
+      "titel": "Biologica hand"
+    },
+    {
+      "foto": "/img/werken/sleutel.jpg",
+      "titel": "Uitvergrote sleutel"
+    }
+  ]
+}

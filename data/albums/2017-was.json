@@ -1,0 +1,29 @@
+{
+  "titel": "Was",
+  "jaar": "2017",
+  "volgorde": 130,
+  "omslag": "/img/omslag/9-0-2.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/p1010825.jpg",
+      "titel": "Was"
+    },
+    {
+      "foto": "/img/werken/p1010826.jpg",
+      "titel": "Was"
+    },
+    {
+      "foto": "/img/werken/p1010827.jpg",
+      "titel": "Was"
+    },
+    {
+      "foto": "/img/werken/p1010828.jpg",
+      "titel": "Was"
+    },
+    {
+      "foto": "/img/werken/p1020139.jpg",
+      "titel": "Was"
+    }
+  ]
+}

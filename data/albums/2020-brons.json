@@ -1,0 +1,33 @@
+{
+  "titel": "Brons",
+  "jaar": "2020",
+  "volgorde": 250,
+  "omslag": "/img/omslag/p1020430.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/p1020430.jpg",
+      "titel": "Knot"
+    },
+    {
+      "foto": "/img/werken/p1020431.jpg",
+      "titel": "Eruption"
+    },
+    {
+      "foto": "/img/werken/p1020432.jpg",
+      "titel": "Shy"
+    },
+    {
+      "foto": "/img/werken/p1020433.jpg",
+      "titel": "Diane"
+    },
+    {
+      "foto": "/img/werken/p1020434.jpg",
+      "titel": "Mask"
+    },
+    {
+      "foto": "/img/werken/p1020435.jpg",
+      "titel": "Owl"
+    }
+  ]
+}

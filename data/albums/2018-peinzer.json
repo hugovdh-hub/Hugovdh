@@ -1,0 +1,21 @@
+{
+  "titel": "Peinzer",
+  "jaar": "2018",
+  "volgorde": 180,
+  "omslag": "/img/omslag/p1020144.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/wp-20180522-001.jpg",
+      "titel": "Peinzer"
+    },
+    {
+      "foto": "/img/werken/wp-20180522-002.jpg",
+      "titel": "Peinzer"
+    },
+    {
+      "foto": "/img/werken/p1020436.jpg",
+      "titel": "Peinzer"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "titel": "Beethoven",
+  "jaar": "2015",
+  "volgorde": 40,
+  "omslag": "/img/omslag/12.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/1-1.jpg",
+      "titel": "Eerste kennismaking met houtbewerking"
+    },
+    {
+      "foto": "/img/werken/2-1.jpg",
+      "titel": "Beethoven"
+    },
+    {
+      "foto": "/img/werken/10-0.jpg",
+      "titel": "Beethoven"
+    },
+    {
+      "foto": "/img/werken/beethoven.jpg",
+      "titel": "Beethoven"
+    },
+    {
+      "foto": "/img/werken/beethoven1.jpg",
+      "titel": "Beethoven"
+    },
+    {
+      "foto": "/img/werken/beethoven2.jpg",
+      "titel": "Beethoven"
+    },
+    {
+      "foto": "/img/werken/p1020422.jpg",
+      "titel": "Stokertjes van Beethoven"
+    },
+    {
+      "foto": "/img/werken/p1020421.jpg",
+      "titel": "Beethoven een blok"
+    },
+    {
+      "foto": "/img/werken/12-0.jpg",
+      "titel": "Beethoven gemaakt van tandenstokers"
+    },
+    {
+      "foto": "/img/werken/p1020423.jpg",
+      "titel": "Rietjes Beethoven"
+    },
+    {
+      "foto": "/img/werken/p1020425.jpg",
+      "titel": "Profiel Beethoven"
+    },
+    {
+      "foto": "/img/werken/p1020426.jpg",
+      "titel": "Draadse Beethoven"
+    },
+    {
+      "foto": "/img/werken/p1020424.jpg",
+      "titel": "Viool van Beethoven"
+    }
+  ]
+}

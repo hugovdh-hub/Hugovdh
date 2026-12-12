@@ -1,0 +1,25 @@
+{
+  "titel": "Schedel",
+  "jaar": "2015",
+  "volgorde": 30,
+  "omslag": "/img/omslag/9-0.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/9-0.jpg",
+      "titel": "Schedel"
+    },
+    {
+      "foto": "/img/werken/dscn2067-0.jpg",
+      "titel": "Schedel"
+    },
+    {
+      "foto": "/img/werken/dscn2069-0.jpg",
+      "titel": "Schedel"
+    },
+    {
+      "foto": "/img/werken/dscn2071-0.jpg",
+      "titel": "Schedel"
+    }
+  ]
+}

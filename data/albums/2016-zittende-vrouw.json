@@ -1,0 +1,53 @@
+{
+  "titel": "Zittende vrouw",
+  "jaar": "2016",
+  "volgorde": 110,
+  "omslag": "/img/omslag/2a-1.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/aa1.jpg",
+      "titel": "Start in klei"
+    },
+    {
+      "foto": "/img/werken/aa19.jpg",
+      "titel": "Afgewerkt in klei"
+    },
+    {
+      "foto": "/img/werken/aaa4.jpg",
+      "titel": "Mal in opbouw"
+    },
+    {
+      "foto": "/img/werken/aaa5.jpg",
+      "titel": "Mal gereinigd"
+    },
+    {
+      "foto": "/img/werken/ab5.jpg",
+      "titel": "Eerste laag in de mal"
+    },
+    {
+      "foto": "/img/werken/dd1.jpg",
+      "titel": "Klaar voor de afwerking"
+    },
+    {
+      "foto": "/img/werken/de1.jpg",
+      "titel": "Zittende vrouw in acrylhars"
+    },
+    {
+      "foto": "/img/werken/de2.jpg",
+      "titel": "Zittende vrouw"
+    },
+    {
+      "foto": "/img/werken/de3.jpg",
+      "titel": "Zittende vrouw"
+    },
+    {
+      "foto": "/img/werken/de4.jpg",
+      "titel": "Zittende vrouw"
+    },
+    {
+      "foto": "/img/werken/de6.jpg",
+      "titel": "Prachtig aan de vijver"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "titel": "Schilderijen",
+  "jaar": "< 2014",
+  "volgorde": 10,
+  "omslag": "/img/omslag/5-1.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/3-0.jpg",
+      "titel": "Perspectief"
+    },
+    {
+      "foto": "/img/werken/4-0.jpg",
+      "titel": "Havenzicht"
+    },
+    {
+      "foto": "/img/werken/5-0.jpg",
+      "titel": "Rubens"
+    },
+    {
+      "foto": "/img/werken/6-0.jpg",
+      "titel": "Impact"
+    },
+    {
+      "foto": "/img/werken/dscn3522.jpg",
+      "titel": "Herfst"
+    },
+    {
+      "foto": "/img/werken/dscn3526.jpg",
+      "titel": "Italië"
+    },
+    {
+      "foto": "/img/werken/dscn3529.jpg",
+      "titel": "Bosrand"
+    },
+    {
+      "foto": "/img/werken/dscn3543.jpg",
+      "titel": "Brug"
+    }
+  ]
+}

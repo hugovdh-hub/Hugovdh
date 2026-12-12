@@ -1,0 +1,21 @@
+{
+  "titel": "2026",
+  "jaar": "2026",
+  "volgorde": 310,
+  "omslag": "/img/omslag/3300-watt.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/3300-watt.jpg",
+      "titel": "3300 Watt"
+    },
+    {
+      "foto": "/img/werken/3300.jpg",
+      "titel": "3300"
+    },
+    {
+      "foto": "/img/werken/wind.jpg",
+      "titel": "Wind"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "titel": "Poepekes",
+  "jaar": "2018",
+  "volgorde": 160,
+  "omslag": "/img/omslag/201804.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/p1020427.jpg",
+      "titel": "Zwart"
+    },
+    {
+      "foto": "/img/werken/p1020428.jpg",
+      "titel": "Cancer"
+    },
+    {
+      "foto": "/img/werken/p1020429.jpg",
+      "titel": "Granito"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "titel": "Dame met masker",
+  "jaar": "2017",
+  "volgorde": 150,
+  "omslag": "/img/omslag/201712.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/2018-05-26-1-0.jpg",
+      "titel": "Gemaskerde dame"
+    },
+    {
+      "foto": "/img/werken/2018-05-26-3-0.jpg",
+      "titel": "Dame met masker"
+    },
+    {
+      "foto": "/img/werken/2018-05-26-5-0.jpg",
+      "titel": "Dame met masker"
+    },
+    {
+      "foto": "/img/werken/2018-05-26-7-0.jpg",
+      "titel": "Dame met masker"
+    },
+    {
+      "foto": "/img/werken/201712-0.jpg",
+      "titel": "Dame met masker"
+    }
+  ]
+}

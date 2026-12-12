@@ -1,0 +1,45 @@
+{
+  "titel": "Torso",
+  "jaar": "2019",
+  "volgorde": 220,
+  "omslag": "/img/omslag/20191207-p1020231.jpg",
+  "tekst": "",
+  "fotos": [
+    {
+      "foto": "/img/werken/20191207-p1020228.jpg",
+      "titel": "Chroom"
+    },
+    {
+      "foto": "/img/werken/20191207-p1020229.jpg",
+      "titel": "Chroom torso"
+    },
+    {
+      "foto": "/img/werken/20191207-p1020230.jpg",
+      "titel": "Oude torso"
+    },
+    {
+      "foto": "/img/werken/20191207-p1020231.jpg",
+      "titel": "549.13 nm golflengte van kleur"
+    },
+    {
+      "foto": "/img/werken/20191207-p1020232.jpg",
+      "titel": "Complementair"
+    },
+    {
+      "foto": "/img/werken/20191207-p1020233.jpg",
+      "titel": "Graniet torso"
+    },
+    {
+      "foto": "/img/werken/20191207-p1020234.jpg",
+      "titel": "Groene marmer torso"
+    },
+    {
+      "foto": "/img/werken/20191207-p1020235.jpg",
+      "titel": "Groen torso"
+    },
+    {
+      "foto": "/img/werken/20191207-p1020237.jpg",
+      "titel": "Blauw torso"
+    }
+  ]
+}
